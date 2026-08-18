@@ -7,7 +7,7 @@ module.exports = {
         path: "app",
         venv: "env",
         message: [
-          "python run.py --execution-provider cuda"
+          "python run.py --execution-provider cpu --max-memory 0"
         ]
       }
     }
